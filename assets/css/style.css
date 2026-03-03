@@ -1,0 +1,137 @@
+html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    position: relative;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav ul, #subnav {
+    list-style-type: none;
+}
+nav{
+    display: inline-block
+}
+
+nav>ul>li {
+    display: inline-block;
+    line-height: 46px;
+    position: relative;
+    text-align: center;
+    width: 10vw;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+nav ul li:hover #subnav {
+    background-color: white;
+    display: block;
+}
+
+nav>ul>li:hover>a {
+    color: black;
+}
+
+nav>ul>li:hover {
+    background-color:gray
+}
+
+#subnav li:hover {
+    background-color: gray;
+}
+
+#subnav li {
+    line-height: 28px;
+    width: 100%;
+    display: block;
+    text-align: left;
+    padding:4px 16px
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 46px;
+    z-index: 2;
+}
+
+section {}
+
+button {
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+/* 
+1.Vị trí
+2.Kích thước
+3.Màu sắc
+4.Kiểu dáng (kiểu chữ, hình tròn, vuông, ...)
+*/
+#subnav {
+    display: none;
+    position: absolute;
+    top:100%;
+    left:0;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    min-width: 160px;
+    box-shadow: 0 0 3px 3px rgb(0, 0, 0,0.3);
+}
+
+#subnav:hover {
+    display: block;
+}
+
+#slider {
+    margin-top: 46px;
+    padding-top: 50%;
+    background: url('/assets/img/chicago.jpg') no-repeat top center / cover;
+    position: relative;
+    z-index: 1;
+}
+
+nav .nav-arrow-down{
+    font-size: 12px;
+}
+
+header .search{
+    color: white;
+    float:right;
+    line-height: 46px;
+    padding: 0 21px;
+}
+.search:hover{
+    background-color: #f44336;
+    cursor: pointer;
+}
+.text-slider > p{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+#slider .content{
+    color: white;
+}
+#content {
+    text-transform: uppercase;
+}
+.text-slider{
+    bottom: 32px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
